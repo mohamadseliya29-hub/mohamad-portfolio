@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1022"/>
+      <stop offset="100%" stop-color="#08090D"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#526BFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C7FF4D" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <g stroke="url(#line)" fill="none">
+    <path d="M700 150 C 900 150, 980 280, 900 400 C 820 520, 940 620, 1080 600" stroke-width="2" opacity="0.9"/>
+    <path d="M650 250 C 780 220, 860 320, 800 420 C 740 520, 820 640, 980 660" stroke-width="1.5" opacity="0.5"/>
+    <path d="M760 100 C 980 120, 1060 260, 980 380 C 900 500, 1000 580, 1120 560" stroke-width="1" opacity="0.35"/>
+  </g>
+  <g fill="#526BFF">
+    <circle cx="700" cy="150" r="6"/><circle cx="900" cy="400" r="8"/><circle cx="1080" cy="600" r="5"/>
+    <circle cx="800" cy="420" r="5" fill="#C7FF4D"/><circle cx="980" cy="660" r="6" fill="#C7FF4D"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="120" y="170" fill="#526BFF" font-size="18" letter-spacing="10" font-family="Arial, Helvetica, sans-serif">PROJECT 03</text>
+    <text x="120" y="280" fill="#F5F6F8" font-size="92" font-weight="700">AI / Data</text>
+    <text x="120" y="380" fill="#F5F6F8" font-size="92" font-weight="700">Science.</text>
+    <text x="120" y="460" fill="#8A9099" font-size="28" font-family="Arial, Helvetica, sans-serif">The next chapter — where curiosity meets data.</text>
+  </g>
+  <g transform="translate(120 560)" font-family="Arial, Helvetica, sans-serif">
+    <rect x="0" y="0" rx="18" ry="18" width="110" height="40" fill="none" stroke="#526BFF" stroke-width="1.5"/>
+    <text x="55" y="26" fill="#AAB4FF" font-size="16" text-anchor="middle" letter-spacing="2">PYTHON</text>
+    <rect x="130" y="0" rx="18" ry="18" width="60" height="40" fill="none" stroke="#526BFF" stroke-width="1.5"/>
+    <text x="160" y="26" fill="#AAB4FF" font-size="16" text-anchor="middle" letter-spacing="2">AI</text>
+    <rect x="210" y="0" rx="18" ry="18" width="150" height="40" fill="none" stroke="#C7FF4D" stroke-width="1.5"/>
+    <text x="285" y="26" fill="#D7EB8A" font-size="16" text-anchor="middle" letter-spacing="2">DATA SCIENCE</text>
+  </g>
+  <text x="1060" y="740" fill="#3a3f4a" font-size="20" font-family="Arial, Helvetica, sans-serif" text-anchor="end">MOHAMAD SELIYA</text>
+</svg>

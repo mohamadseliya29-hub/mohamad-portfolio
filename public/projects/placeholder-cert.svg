@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141821"/>
+      <stop offset="100%" stop-color="#08090D"/>
+    </linearGradient>
+    <linearGradient id="seal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#526BFF"/>
+      <stop offset="100%" stop-color="#C7FF4D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="140" y="100" width="920" height="600" rx="8" fill="none" stroke="#2a3145" stroke-width="2"/>
+  <rect x="160" y="120" width="880" height="560" rx="4" fill="none" stroke="#1e2435" stroke-width="1"/>
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="600" y="230" fill="#8A9099" font-size="20" letter-spacing="12" font-family="Arial, Helvetica, sans-serif">IBM / COURSERA</text>
+    <text x="600" y="340" fill="#F5F6F8" font-size="64" font-weight="700">AI Foundations</text>
+    <text x="600" y="410" fill="#B8C0CC" font-size="34">How Artificial Intelligence Works</text>
+    <line x1="420" y1="470" x2="780" y2="470" stroke="#2f3650" stroke-width="1"/>
+    <text x="600" y="540" fill="#8A9099" font-size="20" font-family="Arial, Helvetica, sans-serif" letter-spacing="4">CERTIFICATION PREVIEW</text>
+  </g>
+  <g transform="translate(920 560)">
+    <circle r="58" fill="none" stroke="url(#seal)" stroke-width="2.5"/>
+    <circle r="46" fill="none" stroke="#526BFF" stroke-width="1" opacity="0.6"/>
+    <text x="0" y="8" text-anchor="middle" fill="#C7FF4D" font-size="18" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="2">IBM</text>
+  </g>
+</svg>
